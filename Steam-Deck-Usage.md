@@ -6,7 +6,9 @@ The two workarounds are:
 1. Use a different terminal emulator that is known to work (e.g. alacritty)  
     The problem with this approach is that you have to repeat the installation each time there's a SteamOS update since only Flatpak installs are preserved. While not difficult to do, it's inconvenient.
 2. Don't use a terminal emulator at all and run MinEdLauncher directly  
-    The problem with this approach is that you get no feedback that MinEdLauncher is running (have to check the [logs] in desktop mode to know what it did). You also have to run it in a mode that doesn't expect user input. This means `/autorun /autoquit` is required and you can't use the restart feature. It also means you can't login to a `/frontier` profile unless you copy the [.cred file] from another source or manually logging in (though not launching the game) by running `STEAM_COMPAT_DATA_PATH=/home/deck/.local/share/Steam/steamapps/compatdata/ ./MinEdLauncher /frontier profile-name`.
+    The problem with this approach is that you get no feedback that MinEdLauncher is running (have to check the [logs] in desktop mode to know what it did). It will usually take around 15-30 seconds to launch the game. It may take longer if a non-Steam update needs to be downloaded (very rare).  
+
+    You also have to run it in a mode that doesn't expect user input. This means `/autorun /autoquit` is required and you can't use the restart feature. It also means you can't login to a `/frontier` profile unless you copy the [.cred file] from another source or manually logging in (though not launching the game) by running `STEAM_COMPAT_DATA_PATH=/home/deck/.local/share/Steam/steamapps/compatdata/ ./MinEdLauncher /frontier profile-name`.
 
 # 1. Use Alacritty
 Open a terminal in desktop mode and run the following:
