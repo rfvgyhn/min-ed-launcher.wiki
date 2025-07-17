@@ -1,6 +1,6 @@
 You can follow the normal [Steam Setup] instructions in desktop mode from the readme up until setting the launch options (4.iv).
 
-The Steam Deck currently requires a workaround to run properly (see [#141] for details). Normally, you'd just follow the Steam setup instructions, however, `konsole` (the default terminal emulator on a Steam Deck) currently has problems expanding the necessary `%command%` parameter.
+The Steam Deck currently requires a workaround to run properly (see [#141] and [#171] for details). Normally, you'd just follow the Steam setup instructions, however, `konsole` (the default terminal emulator on a Steam Deck) currently has problems expanding the necessary `%command%` parameter.
 
 The two workarounds are:
 1. Don't use a terminal emulator at all and run MinEdLauncher directly  
@@ -36,6 +36,7 @@ Use the alacritty example from the [Steam Setup] section for you launch options
 
 [Steam Setup]: https://github.com/rfvgyhn/min-ed-launcher?#steam
 [#141]: https://github.com/rfvgyhn/min-ed-launcher/issues/141
+[#171]: https://github.com/rfvgyhn/min-ed-launcher/issues/171
 [logs]: https://github.com/rfvgyhn/min-ed-launcher?#troubleshooting
 [.cred file]: https://github.com/rfvgyhn/min-ed-launcher?#multi-account
 [arch wiki]: https://wiki.archlinux.org/title/Pacman/Package_signing
